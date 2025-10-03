@@ -1,0 +1,20 @@
+{
+  "name": "03-javascript-exercise",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "exercise-01": "node exercise/01-exercise.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/angela131123/20251002-Introduccion-JS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/angela131123/20251002-Introduccion-JS/issues"
+  },
+  "homepage": "https://github.com/angela131123/20251002-Introduccion-JS#readme"
+}
