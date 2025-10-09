@@ -1,1 +1,4 @@
-console.log("diseño web"+ new Date().toLocaleDateString());
+nombre = ("Lucas");
+hobby = ("Patinar");
+
+console.log("Hola, soy " + nombre + " y me gusta " + hobby);
